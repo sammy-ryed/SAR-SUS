@@ -1,0 +1,201 @@
+transaction_id,account_id,customer_name,transaction_date,transaction_type,amount,recipient_account,recipient_name,description
+TXN_IN001,ACC_IN1001,Rajesh Kumar Sharma,2026-02-01 09:15:00,deposit,985000.00,,,Cash deposit - Business receipts
+TXN_IN002,ACC_IN1001,Rajesh Kumar Sharma,2026-02-01 10:30:00,deposit,975000.00,,,Cash deposit - Business receipts
+TXN_IN003,ACC_IN1001,Rajesh Kumar Sharma,2026-02-01 14:45:00,deposit,990000.00,,,Cash deposit - Business receipts
+TXN_IN004,ACC_IN1001,Rajesh Kumar Sharma,2026-02-01 16:20:00,deposit,995000.00,,,Cash deposit - Business receipts
+TXN_IN005,ACC_IN1001,Rajesh Kumar Sharma,2026-02-02 09:00:00,deposit,988000.00,,,Cash deposit - Business receipts
+TXN_IN006,ACC_IN1001,Rajesh Kumar Sharma,2026-02-02 11:15:00,deposit,992000.00,,,Cash deposit - Business receipts
+TXN_IN007,ACC_IN1001,Rajesh Kumar Sharma,2026-02-02 15:30:00,deposit,978000.00,,,Cash deposit - Business receipts
+TXN_IN008,ACC_IN1002,Priya Patel,2026-02-03 10:00:00,transfer,2500000.00,ACC_UAE001,Zayed Trading LLC,Export payment
+TXN_IN009,ACC_IN1002,Priya Patel,2026-02-03 11:30:00,transfer,3200000.00,ACC_UAE001,Zayed Trading LLC,Advance for goods
+TXN_IN010,ACC_IN1002,Priya Patel,2026-02-04 09:45:00,transfer,2800000.00,ACC_UAE001,Zayed Trading LLC,Outstanding invoice
+TXN_IN011,ACC_IN1003,Sanjay Deshmukh,2026-02-04 08:15:00,deposit,495000.00,,,RTGS receipt
+TXN_IN012,ACC_IN1003,Sanjay Deshmukh,2026-02-04 09:45:00,deposit,498000.00,,,NEFT receipt
+TXN_IN013,ACC_IN1003,Sanjay Deshmukh,2026-02-04 11:30:00,deposit,492000.00,,,UPI collection
+TXN_IN014,ACC_IN1003,Sanjay Deshmukh,2026-02-04 13:00:00,deposit,497000.00,,,Cash deposit
+TXN_IN015,ACC_IN1003,Sanjay Deshmukh,2026-02-04 14:45:00,deposit,496000.00,,,Cheque deposit
+TXN_IN016,ACC_IN1003,Sanjay Deshmukh,2026-02-04 16:20:00,deposit,499000.00,,,IMPS receipt
+TXN_IN017,ACC_IN1003,Sanjay Deshmukh,2026-02-05 09:00:00,deposit,493000.00,,,Cash deposit
+TXN_IN018,ACC_IN1003,Sanjay Deshmukh,2026-02-05 10:30:00,deposit,498000.00,,,Business receipt
+TXN_IN019,ACC_IN1004,Ananya Iyer,2026-02-05 11:00:00,transfer,1250000.00,ACC_SG001,Singapore Holdings Pte,Consulting fees
+TXN_IN020,ACC_IN1004,Ananya Iyer,2026-02-05 13:30:00,transfer,1180000.00,ACC_SG001,Singapore Holdings Pte,Professional services
+TXN_IN021,ACC_IN1004,Ananya Iyer,2026-02-06 10:00:00,transfer,1220000.00,ACC_SG001,Singapore Holdings Pte,Advisory payment
+TXN_IN022,ACC_IN1004,Ananya Iyer,2026-02-06 14:30:00,transfer,1195000.00,ACC_SG001,Singapore Holdings Pte,Management fee
+TXN_IN023,ACC_IN1005,Vikram Singh Rathore,2026-02-06 09:00:00,deposit,8500000.00,,,Real estate sale proceeds
+TXN_IN024,ACC_IN1005,Vikram Singh Rathore,2026-02-06 09:30:00,transfer,8500000.00,ACC_IN1006,Meera Singh Rathore,Gift to spouse
+TXN_IN025,ACC_IN1006,Meera Singh Rathore,2026-02-06 10:00:00,transfer,8500000.00,ACC_IN1007,Vikram Enterprises Pvt Ltd,Business investment
+TXN_IN026,ACC_IN1007,Vikram Enterprises Pvt Ltd,2026-02-06 10:30:00,transfer,8490000.00,ACC_IN1005,Vikram Singh Rathore,Director loan repayment
+TXN_IN027,ACC_IN1008,Mohammed Akhtar Khan,2026-02-07 08:00:00,deposit,245000.00,,,Cash deposit
+TXN_IN028,ACC_IN1008,Mohammed Akhtar Khan,2026-02-07 10:15:00,deposit,255000.00,,,Cash deposit
+TXN_IN029,ACC_IN1008,Mohammed Akhtar Khan,2026-02-07 12:30:00,deposit,248000.00,,,Cash deposit
+TXN_IN030,ACC_IN1008,Mohammed Akhtar Khan,2026-02-07 14:45:00,deposit,252000.00,,,Cash deposit
+TXN_IN031,ACC_IN1008,Mohammed Akhtar Khan,2026-02-07 16:00:00,deposit,250000.00,,,Cash deposit
+TXN_IN032,ACC_IN1008,Mohammed Akhtar Khan,2026-02-08 09:00:00,deposit,247000.00,,,Cash deposit
+TXN_IN033,ACC_IN1008,Mohammed Akhtar Khan,2026-02-08 11:15:00,deposit,253000.00,,,Cash deposit
+TXN_IN034,ACC_IN1008,Mohammed Akhtar Khan,2026-02-08 13:30:00,deposit,249000.00,,,Cash deposit
+TXN_IN035,ACC_IN1009,Lakshmi Venkataraman,2026-02-08 10:00:00,transfer,3500000.00,ACC_MY001,Kuala Lumpur Traders,Import payment
+TXN_IN036,ACC_IN1009,Lakshmi Venkataraman,2026-02-08 11:30:00,withdrawal,2800000.00,,,Cash withdrawal for business
+TXN_IN037,ACC_IN1009,Lakshmi Venkataraman,2026-02-08 14:00:00,deposit,2750000.00,,,Cash deposit
+TXN_IN038,ACC_IN1010,Arjun Mehta,2026-02-09 09:00:00,deposit,990000.00,,,Jewellery sale proceeds
+TXN_IN039,ACC_IN1010,Arjun Mehta,2026-02-09 09:15:00,deposit,985000.00,,,Jewellery sale proceeds
+TXN_IN040,ACC_IN1010,Arjun Mehta,2026-02-09 09:30:00,deposit,995000.00,,,Jewellery sale proceeds
+TXN_IN041,ACC_IN1010,Arjun Mehta,2026-02-09 09:45:00,deposit,988000.00,,,Jewellery sale proceeds
+TXN_IN042,ACC_IN1010,Arjun Mehta,2026-02-09 10:00:00,deposit,992000.00,,,Jewellery sale proceeds
+TXN_IN043,ACC_IN1010,Arjun Mehta,2026-02-09 10:15:00,deposit,987000.00,,,Jewellery sale proceeds
+TXN_IN044,ACC_IN1010,Arjun Mehta,2026-02-09 10:30:00,deposit,993000.00,,,Jewellery sale proceeds
+TXN_IN045,ACC_IN1010,Arjun Mehta,2026-02-09 10:45:00,deposit,989000.00,,,Jewellery sale proceeds
+TXN_IN046,ACC_IN1010,Arjun Mehta,2026-02-09 11:00:00,deposit,991000.00,,,Jewellery sale proceeds
+TXN_IN047,ACC_IN1010,Arjun Mehta,2026-02-09 11:15:00,deposit,994000.00,,,Jewellery sale proceeds
+TXN_IN048,ACC_IN1011,Deepika Reddy,2026-02-09 12:00:00,transfer,5500000.00,ACC_HK001,Hong Kong Investments Ltd,Portfolio investment
+TXN_IN049,ACC_IN1011,Deepika Reddy,2026-02-09 15:30:00,transfer,4800000.00,ACC_HK001,Hong Kong Investments Ltd,Additional investment
+TXN_IN050,ACC_IN1012,Rahul Chopra,2026-02-10 08:00:00,deposit,150000.00,,,UPI collection
+TXN_IN051,ACC_IN1012,Rahul Chopra,2026-02-10 08:30:00,deposit,145000.00,,,UPI collection
+TXN_IN052,ACC_IN1012,Rahul Chopra,2026-02-10 09:00:00,deposit,155000.00,,,UPI collection
+TXN_IN053,ACC_IN1012,Rahul Chopra,2026-02-10 09:30:00,deposit,148000.00,,,UPI collection
+TXN_IN054,ACC_IN1012,Rahul Chopra,2026-02-10 10:00:00,deposit,152000.00,,,UPI collection
+TXN_IN055,ACC_IN1012,Rahul Chopra,2026-02-10 10:30:00,deposit,147000.00,,,UPI collection
+TXN_IN056,ACC_IN1012,Rahul Chopra,2026-02-10 11:00:00,deposit,153000.00,,,UPI collection
+TXN_IN057,ACC_IN1012,Rahul Chopra,2026-02-10 11:30:00,deposit,149000.00,,,UPI collection
+TXN_IN058,ACC_IN1012,Rahul Chopra,2026-02-10 12:00:00,deposit,151000.00,,,UPI collection
+TXN_IN059,ACC_IN1012,Rahul Chopra,2026-02-10 12:30:00,deposit,146000.00,,,UPI collection
+TXN_IN060,ACC_IN1013,Kavita Nair,2026-02-10 13:00:00,transfer,7500000.00,ACC_CH001,Zurich Capital AG,Investment abroad
+TXN_IN061,ACC_IN1013,Kavita Nair,2026-02-10 14:30:00,transfer,6800000.00,ACC_CH001,Zurich Capital AG,Additional funding
+TXN_IN062,ACC_IN1014,Amit Gupta,2026-02-11 09:00:00,deposit,485000.00,,,Cash deposit - Shop sales
+TXN_IN063,ACC_IN1014,Amit Gupta,2026-02-11 09:20:00,deposit,490000.00,,,Cash deposit - Shop sales
+TXN_IN064,ACC_IN1014,Amit Gupta,2026-02-11 09:40:00,deposit,488000.00,,,Cash deposit - Shop sales
+TXN_IN065,ACC_IN1014,Amit Gupta,2026-02-11 10:00:00,deposit,492000.00,,,Cash deposit - Shop sales
+TXN_IN066,ACC_IN1014,Amit Gupta,2026-02-11 10:20:00,deposit,487000.00,,,Cash deposit - Shop sales
+TXN_IN067,ACC_IN1014,Amit Gupta,2026-02-11 10:40:00,deposit,493000.00,,,Cash deposit - Shop sales
+TXN_IN068,ACC_IN1014,Amit Gupta,2026-02-11 11:00:00,deposit,489000.00,,,Cash deposit - Shop sales
+TXN_IN069,ACC_IN1014,Amit Gupta,2026-02-11 11:20:00,deposit,491000.00,,,Cash deposit - Shop sales
+TXN_IN070,ACC_IN1014,Amit Gupta,2026-02-11 11:40:00,deposit,494000.00,,,Cash deposit - Shop sales
+TXN_IN071,ACC_IN1014,Amit Gupta,2026-02-11 12:00:00,deposit,486000.00,,,Cash deposit - Shop sales
+TXN_IN072,ACC_IN1015,Sneha Banerjee,2026-02-11 10:00:00,transfer,1850000.00,ACC_UK001,London Properties Ltd,Property investment
+TXN_IN073,ACC_IN1015,Sneha Banerjee,2026-02-11 12:30:00,transfer,1920000.00,ACC_UK001,London Properties Ltd,Additional deposit
+TXN_IN074,ACC_IN1015,Sneha Banerjee,2026-02-11 15:00:00,transfer,1880000.00,ACC_UK001,London Properties Ltd,Final payment
+TXN_IN075,ACC_IN1016,Karan Malhotra,2026-02-11 13:00:00,deposit,12500000.00,,,Business sale proceeds
+TXN_IN076,ACC_IN1016,Karan Malhotra,2026-02-11 13:30:00,withdrawal,12450000.00,,,Cash withdrawal
+TXN_IN077,ACC_IN1017,Pooja Joshi,2026-02-11 14:00:00,deposit,995000.00,,,Commission payment
+TXN_IN078,ACC_IN1017,Pooja Joshi,2026-02-11 14:15:00,deposit,985000.00,,,Commission payment
+TXN_IN079,ACC_IN1017,Pooja Joshi,2026-02-11 14:30:00,deposit,990000.00,,,Commission payment
+TXN_IN080,ACC_IN1017,Pooja Joshi,2026-02-11 14:45:00,deposit,988000.00,,,Commission payment
+TXN_IN081,ACC_IN1017,Pooja Joshi,2026-02-11 15:00:00,deposit,992000.00,,,Commission payment
+TXN_IN082,ACC_IN1018,Suresh Krishnan,2026-02-11 16:00:00,transfer,4500000.00,ACC_PAN001,Panama Offshore Corp,Business payment
+TXN_IN083,ACC_IN1018,Suresh Krishnan,2026-02-11 17:00:00,transfer,4200000.00,ACC_PAN001,Panama Offshore Corp,Services rendered
+TXN_IN084,ACC_IN1019,Divya Srinivasan,2026-02-12 08:00:00,deposit,195000.00,,,ATM cash deposit
+TXN_IN085,ACC_IN1019,Divya Srinivasan,2026-02-12 08:15:00,deposit,198000.00,,,ATM cash deposit
+TXN_IN086,ACC_IN1019,Divya Srinivasan,2026-02-12 08:30:00,deposit,192000.00,,,ATM cash deposit
+TXN_IN087,ACC_IN1019,Divya Srinivasan,2026-02-12 08:45:00,deposit,197000.00,,,ATM cash deposit
+TXN_IN088,ACC_IN1019,Divya Srinivasan,2026-02-12 09:00:00,deposit,194000.00,,,ATM cash deposit
+TXN_IN089,ACC_IN1019,Divya Srinivasan,2026-02-12 09:15:00,deposit,196000.00,,,ATM cash deposit
+TXN_IN090,ACC_IN1019,Divya Srinivasan,2026-02-12 09:30:00,deposit,193000.00,,,ATM cash deposit
+TXN_IN091,ACC_IN1019,Divya Srinivasan,2026-02-12 09:45:00,deposit,199000.00,,,ATM cash deposit
+TXN_IN092,ACC_IN1019,Divya Srinivasan,2026-02-12 10:00:00,deposit,195000.00,,,ATM cash deposit
+TXN_IN093,ACC_IN1019,Divya Srinivasan,2026-02-12 10:15:00,deposit,198000.00,,,ATM cash deposit
+TXN_IN094,ACC_IN1020,Harish Rao,2026-02-12 09:00:00,transfer,3200000.00,ACC_CY001,Cyprus Trading House,Export remittance
+TXN_IN095,ACC_IN1020,Harish Rao,2026-02-12 10:30:00,transfer,2950000.00,ACC_CY001,Cyprus Trading House,Outstanding invoices
+TXN_IN096,ACC_IN1020,Harish Rao,2026-02-12 12:00:00,transfer,3100000.00,ACC_CY001,Cyprus Trading House,Advance payment
+TXN_IN097,ACC_IN1021,Neha Agarwal,2026-02-12 10:00:00,deposit,890000.00,,,Real estate commission
+TXN_IN098,ACC_IN1021,Neha Agarwal,2026-02-12 10:30:00,deposit,910000.00,,,Real estate commission
+TXN_IN099,ACC_IN1021,Neha Agarwal,2026-02-12 11:00:00,deposit,895000.00,,,Real estate commission
+TXN_IN100,ACC_IN1021,Neha Agarwal,2026-02-12 11:30:00,deposit,905000.00,,,Real estate commission
+TXN_IN101,ACC_IN1021,Neha Agarwal,2026-02-12 12:00:00,deposit,900000.00,,,Real estate commission
+TXN_IN102,ACC_IN1021,Neha Agarwal,2026-02-12 12:30:00,deposit,898000.00,,,Real estate commission
+TXN_IN103,ACC_IN1022,Aditya Saxena,2026-02-12 11:00:00,deposit,25000000.00,,,Inheritance receipt
+TXN_IN104,ACC_IN1022,Aditya Saxena,2026-02-12 11:15:00,transfer,24950000.00,ACC_IN1023,Saxena Family Trust,Trust transfer
+TXN_IN105,ACC_IN1023,Saxena Family Trust,2026-02-12 11:30:00,transfer,24900000.00,ACC_IN1022,Aditya Saxena,Loan to beneficiary
+TXN_IN106,ACC_IN1024,Ritu Kapoor,2026-02-12 12:00:00,deposit,745000.00,,,Cash deposit - Business
+TXN_IN107,ACC_IN1024,Ritu Kapoor,2026-02-12 12:20:00,deposit,755000.00,,,Cash deposit - Business
+TXN_IN108,ACC_IN1024,Ritu Kapoor,2026-02-12 12:40:00,deposit,748000.00,,,Cash deposit - Business
+TXN_IN109,ACC_IN1024,Ritu Kapoor,2026-02-12 13:00:00,deposit,752000.00,,,Cash deposit - Business
+TXN_IN110,ACC_IN1024,Ritu Kapoor,2026-02-12 13:20:00,deposit,750000.00,,,Cash deposit - Business
+TXN_IN111,ACC_IN1025,Manish Sharma,2026-02-12 13:00:00,transfer,5800000.00,ACC_BVI001,BVI Holdings Corp,Investment
+TXN_IN112,ACC_IN1025,Manish Sharma,2026-02-12 14:30:00,transfer,5500000.00,ACC_BVI001,BVI Holdings Corp,Capital injection
+TXN_IN113,ACC_IN1026,Anjali Verma,2026-02-12 14:00:00,deposit,395000.00,,,Tuition fee collection
+TXN_IN114,ACC_IN1026,Anjali Verma,2026-02-12 14:20:00,deposit,398000.00,,,Tuition fee collection
+TXN_IN115,ACC_IN1026,Anjali Verma,2026-02-12 14:40:00,deposit,392000.00,,,Tuition fee collection
+TXN_IN116,ACC_IN1026,Anjali Verma,2026-02-12 15:00:00,deposit,397000.00,,,Tuition fee collection
+TXN_IN117,ACC_IN1026,Anjali Verma,2026-02-12 15:20:00,deposit,394000.00,,,Tuition fee collection
+TXN_IN118,ACC_IN1026,Anjali Verma,2026-02-12 15:40:00,deposit,396000.00,,,Tuition fee collection
+TXN_IN119,ACC_IN1026,Anjali Verma,2026-02-12 16:00:00,deposit,393000.00,,,Tuition fee collection
+TXN_IN120,ACC_IN1026,Anjali Verma,2026-02-12 16:20:00,deposit,399000.00,,,Tuition fee collection
+TXN_IN121,ACC_IN1027,Varun Dhawan,2026-02-12 15:00:00,deposit,18500000.00,,,Property sale
+TXN_IN122,ACC_IN1027,Varun Dhawan,2026-02-12 15:30:00,withdrawal,9200000.00,,,Cash withdrawal
+TXN_IN123,ACC_IN1027,Varun Dhawan,2026-02-12 16:00:00,withdrawal,9250000.00,,,Cash withdrawal
+TXN_IN124,ACC_IN1028,Shruti Pillai,2026-02-12 16:00:00,transfer,2200000.00,ACC_SING01,Singapore Shell Company,Consulting fee
+TXN_IN125,ACC_IN1028,Shruti Pillai,2026-02-12 16:30:00,transfer,2150000.00,ACC_SING01,Singapore Shell Company,Management fee
+TXN_IN126,ACC_IN1028,Shruti Pillai,2026-02-12 17:00:00,transfer,2180000.00,ACC_SING01,Singapore Shell Company,Advisory charges
+TXN_IN127,ACC_IN1029,Rohit Bhatt,2026-02-12 16:30:00,deposit,595000.00,,,Pharmaceutical sales
+TXN_IN128,ACC_IN1029,Rohit Bhatt,2026-02-12 16:45:00,deposit,598000.00,,,Pharmaceutical sales
+TXN_IN129,ACC_IN1029,Rohit Bhatt,2026-02-12 17:00:00,deposit,592000.00,,,Pharmaceutical sales
+TXN_IN130,ACC_IN1029,Rohit Bhatt,2026-02-12 17:15:00,deposit,597000.00,,,Pharmaceutical sales
+TXN_IN131,ACC_IN1029,Rohit Bhatt,2026-02-12 17:30:00,deposit,594000.00,,,Pharmaceutical sales
+TXN_IN132,ACC_IN1030,Gauri Kulkarni,2026-02-12 17:00:00,transfer,15500000.00,ACC_LUX001,Luxembourg Holding SA,Offshore investment
+TXN_IN133,ACC_IN1030,Gauri Kulkarni,2026-02-12 17:45:00,transfer,14800000.00,ACC_LUX001,Luxembourg Holding SA,Portfolio diversification
+TXN_IN134,ACC_IN1031,Abhishek Roy,2026-02-12 18:00:00,deposit,295000.00,,,Restaurant receipts
+TXN_IN135,ACC_IN1031,Abhishek Roy,2026-02-12 18:15:00,deposit,298000.00,,,Restaurant receipts
+TXN_IN136,ACC_IN1031,Abhishek Roy,2026-02-12 18:30:00,deposit,292000.00,,,Restaurant receipts
+TXN_IN137,ACC_IN1031,Abhishek Roy,2026-02-12 18:45:00,deposit,297000.00,,,Restaurant receipts
+TXN_IN138,ACC_IN1031,Abhishek Roy,2026-02-12 19:00:00,deposit,294000.00,,,Restaurant receipts
+TXN_IN139,ACC_IN1031,Abhishek Roy,2026-02-12 19:15:00,deposit,296000.00,,,Restaurant receipts
+TXN_IN140,ACC_IN1031,Abhishek Roy,2026-02-12 19:30:00,deposit,293000.00,,,Restaurant receipts
+TXN_IN141,ACC_IN1031,Abhishek Roy,2026-02-12 19:45:00,deposit,299000.00,,,Restaurant receipts
+TXN_IN142,ACC_IN1032,Simran Kaur,2026-02-12 18:30:00,deposit,35000000.00,,,Lottery winnings
+TXN_IN143,ACC_IN1032,Simran Kaur,2026-02-12 18:45:00,transfer,10000000.00,ACC_IN1033,Kaur Investments Pvt,Investment company
+TXN_IN144,ACC_IN1033,Kaur Investments Pvt,2026-02-12 19:00:00,transfer,9950000.00,ACC_IN1032,Simran Kaur,Dividend payment
+TXN_IN145,ACC_IN1034,Naveen Kumar,2026-02-12 19:00:00,deposit,695000.00,,,Textile sales
+TXN_IN146,ACC_IN1034,Naveen Kumar,2026-02-12 19:15:00,deposit,698000.00,,,Textile sales
+TXN_IN147,ACC_IN1034,Naveen Kumar,2026-02-12 19:30:00,deposit,692000.00,,,Textile sales
+TXN_IN148,ACC_IN1034,Naveen Kumar,2026-02-12 19:45:00,deposit,697000.00,,,Textile sales
+TXN_IN149,ACC_IN1034,Naveen Kumar,2026-02-12 20:00:00,deposit,694000.00,,,Textile sales
+TXN_IN150,ACC_IN1035,Tanvi Bhattacharya,2026-02-12 20:00:00,transfer,8900000.00,ACC_MAU001,Mauritius Offshore Fund,Tax planning
+TXN_IN151,ACC_IN1035,Tanvi Bhattacharya,2026-02-12 20:30:00,transfer,8500000.00,ACC_MAU001,Mauritius Offshore Fund,Asset protection
+TXN_IN152,ACC_IN1036,Praveen Nambiar,2026-02-12 20:30:00,deposit,195000.00,,,Export proceeds
+TXN_IN153,ACC_IN1036,Praveen Nambiar,2026-02-12 20:45:00,deposit,198000.00,,,Export proceeds
+TXN_IN154,ACC_IN1036,Praveen Nambiar,2026-02-12 21:00:00,deposit,192000.00,,,Export proceeds
+TXN_IN155,ACC_IN1036,Praveen Nambiar,2026-02-12 21:15:00,deposit,197000.00,,,Export proceeds
+TXN_IN156,ACC_IN1036,Praveen Nambiar,2026-02-12 21:30:00,deposit,194000.00,,,Export proceeds
+TXN_IN157,ACC_IN1036,Praveen Nambiar,2026-02-12 21:45:00,deposit,196000.00,,,Export proceeds
+TXN_IN158,ACC_IN1036,Praveen Nambiar,2026-02-12 22:00:00,deposit,193000.00,,,Export proceeds
+TXN_IN159,ACC_IN1037,Nisha Menon,2026-02-12 21:00:00,transfer,6500000.00,ACC_CAYMAN,Cayman Islands Trust,Estate planning
+TXN_IN160,ACC_IN1037,Nisha Menon,2026-02-12 21:45:00,transfer,6200000.00,ACC_CAYMAN,Cayman Islands Trust,Wealth preservation
+TXN_IN161,ACC_IN1038,Aryan Thakur,2026-02-12 22:00:00,deposit,895000.00,,,Construction payments
+TXN_IN162,ACC_IN1038,Aryan Thakur,2026-02-12 22:15:00,deposit,898000.00,,,Construction payments
+TXN_IN163,ACC_IN1038,Aryan Thakur,2026-02-12 22:30:00,deposit,892000.00,,,Construction payments
+TXN_IN164,ACC_IN1038,Aryan Thakur,2026-02-12 22:45:00,deposit,897000.00,,,Construction payments
+TXN_IN165,ACC_IN1038,Aryan Thakur,2026-02-12 23:00:00,deposit,894000.00,,,Construction payments
+TXN_IN166,ACC_IN1039,Ishita Das,2026-02-13 08:00:00,deposit,50000000.00,,,Business merger proceeds
+TXN_IN167,ACC_IN1039,Ishita Das,2026-02-13 08:30:00,withdrawal,25000000.00,,,Large cash withdrawal
+TXN_IN168,ACC_IN1039,Ishita Das,2026-02-13 09:00:00,withdrawal,24950000.00,,,Large cash withdrawal
+TXN_IN169,ACC_IN1040,Siddharth Bose,2026-02-13 09:00:00,transfer,4500000.00,ACC_DUBAI01,Dubai Gold Trading LLC,Bullion import
+TXN_IN170,ACC_IN1040,Siddharth Bose,2026-02-13 10:30:00,transfer,4200000.00,ACC_DUBAI01,Dubai Gold Trading LLC,Gold purchase
+TXN_IN171,ACC_IN1040,Siddharth Bose,2026-02-13 12:00:00,transfer,4350000.00,ACC_DUBAI01,Dubai Gold Trading LLC,Precious metal deal
+TXN_IN172,ACC_IN1041,Meera Raghavan,2026-02-13 10:00:00,deposit,145000.00,,,Software licensing fee
+TXN_IN173,ACC_IN1041,Meera Raghavan,2026-02-13 10:15:00,deposit,148000.00,,,Software licensing fee
+TXN_IN174,ACC_IN1041,Meera Raghavan,2026-02-13 10:30:00,deposit,142000.00,,,Software licensing fee
+TXN_IN175,ACC_IN1041,Meera Raghavan,2026-02-13 10:45:00,deposit,147000.00,,,Software licensing fee
+TXN_IN176,ACC_IN1041,Meera Raghavan,2026-02-13 11:00:00,deposit,144000.00,,,Software licensing fee
+TXN_IN177,ACC_IN1041,Meera Raghavan,2026-02-13 11:15:00,deposit,146000.00,,,Software licensing fee
+TXN_IN178,ACC_IN1041,Meera Raghavan,2026-02-13 11:30:00,deposit,143000.00,,,Software licensing fee
+TXN_IN179,ACC_IN1041,Meera Raghavan,2026-02-13 11:45:00,deposit,149000.00,,,Software licensing fee
+TXN_IN180,ACC_IN1042,Vishal Mishra,2026-02-13 11:00:00,deposit,28000000.00,,,IPO allotment
+TXN_IN181,ACC_IN1042,Vishal Mishra,2026-02-13 11:30:00,transfer,28000000.00,ACC_IN1043,Mishra HUF,HUF contribution
+TXN_IN182,ACC_IN1043,Mishra HUF,2026-02-13 12:00:00,transfer,27950000.00,ACC_IN1042,Vishal Mishra,HUF distribution
+TXN_IN183,ACC_IN1044,Preeti Choudhary,2026-02-13 12:00:00,deposit,795000.00,,,Cash deposit - Salon
+TXN_IN184,ACC_IN1044,Preeti Choudhary,2026-02-13 12:20:00,deposit,798000.00,,,Cash deposit - Salon
+TXN_IN185,ACC_IN1044,Preeti Choudhary,2026-02-13 12:40:00,deposit,792000.00,,,Cash deposit - Salon
+TXN_IN186,ACC_IN1044,Preeti Choudhary,2026-02-13 13:00:00,deposit,797000.00,,,Cash deposit - Salon
+TXN_IN187,ACC_IN1044,Preeti Choudhary,2026-02-13 13:20:00,deposit,794000.00,,,Cash deposit - Salon
+TXN_IN188,ACC_IN1045,Rajiv Sinha,2026-02-13 13:00:00,transfer,9500000.00,ACC_SEYC01,Seychelles Trading Co,Trading profits
+TXN_IN189,ACC_IN1045,Rajiv Sinha,2026-02-13 14:30:00,transfer,9200000.00,ACC_SEYC01,Seychelles Trading Co,Export payment
+TXN_IN190,ACC_IN1046,Priyanka Pandey,2026-02-13 14:00:00,deposit,345000.00,,,Gym membership fees
+TXN_IN191,ACC_IN1046,Priyanka Pandey,2026-02-13 14:15:00,deposit,348000.00,,,Gym membership fees
+TXN_IN192,ACC_IN1046,Priyanka Pandey,2026-02-13 14:30:00,deposit,342000.00,,,Gym membership fees
+TXN_IN193,ACC_IN1046,Priyanka Pandey,2026-02-13 14:45:00,deposit,347000.00,,,Gym membership fees
+TXN_IN194,ACC_IN1046,Priyanka Pandey,2026-02-13 15:00:00,deposit,344000.00,,,Gym membership fees
+TXN_IN195,ACC_IN1046,Priyanka Pandey,2026-02-13 15:15:00,deposit,346000.00,,,Gym membership fees
+TXN_IN196,ACC_IN1046,Priyanka Pandey,2026-02-13 15:30:00,deposit,343000.00,,,Gym membership fees
+TXN_IN197,ACC_IN1046,Priyanka Pandey,2026-02-13 15:45:00,deposit,349000.00,,,Gym membership fees
+TXN_IN198,ACC_IN1047,Ashok Tiwari,2026-02-13 15:00:00,deposit,42000000.00,,,Land sale proceeds
+TXN_IN199,ACC_IN1047,Ashok Tiwari,2026-02-13 15:30:00,transfer,20000000.00,ACC_IN1048,Tiwari Brothers Pvt,Partnership investment
+TXN_IN200,ACC_IN1048,Tiwari Brothers Pvt,2026-02-13 16:00:00,transfer,19950000.00,ACC_IN1047,Ashok Tiwari,Loan repayment

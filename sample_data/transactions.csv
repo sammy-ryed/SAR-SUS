@@ -1,0 +1,41 @@
+transaction_id,account_id,customer_name,transaction_date,transaction_type,amount,recipient_account,recipient_name,description
+TXN001,ACC1001,John Smith,2026-02-10 09:15:00,deposit,15000.00,,,Cash deposit
+TXN002,ACC1001,John Smith,2026-02-10 10:30:00,withdrawal,9500.00,,,ATM withdrawal
+TXN003,ACC1001,John Smith,2026-02-10 14:45:00,withdrawal,9500.00,,,ATM withdrawal
+TXN004,ACC1001,John Smith,2026-02-10 18:20:00,withdrawal,9500.00,,,ATM withdrawal
+TXN005,ACC1002,Sarah Johnson,2026-02-09 11:00:00,transfer,12500.00,OFF001,Offshore Corp,International wire
+TXN006,ACC1002,Sarah Johnson,2026-02-09 13:30:00,transfer,11800.00,OFF001,Offshore Corp,Business payment
+TXN007,ACC1002,Sarah Johnson,2026-02-10 09:00:00,transfer,12200.00,OFF001,Offshore Corp,Consulting fee
+TXN008,ACC1003,Michael Brown,2026-02-08 08:15:00,deposit,9900.00,,,Check deposit
+TXN009,ACC1003,Michael Brown,2026-02-08 09:45:00,deposit,9950.00,,,Check deposit
+TXN010,ACC1003,Michael Brown,2026-02-08 11:30:00,deposit,9880.00,,,Check deposit
+TXN011,ACC1003,Michael Brown,2026-02-08 14:00:00,deposit,9920.00,,,Check deposit
+TXN012,ACC1004,Emily Davis,2026-02-11 10:00:00,transfer,25000.00,CEX001,Cash Exchange LLC,Currency exchange
+TXN013,ACC1004,Emily Davis,2026-02-11 11:30:00,withdrawal,5000.00,,,Cash withdrawal
+TXN014,ACC1005,Robert Wilson,2026-02-10 16:00:00,deposit,8000.00,,,Payroll deposit
+TXN015,ACC1005,Robert Wilson,2026-02-11 09:30:00,withdrawal,2500.00,,,ATM withdrawal
+TXN016,ACC1006,Lisa Anderson,2026-02-09 14:00:00,transfer,18000.00,UNK001,Unknown Entity,Payment
+TXN017,ACC1006,Lisa Anderson,2026-02-10 10:15:00,transfer,17500.00,UNK001,Unknown Entity,Settlement
+TXN018,ACC1007,David Martinez,2026-02-07 10:00:00,deposit,3000.00,,,Direct deposit
+TXN019,ACC1007,David Martinez,2026-02-08 11:00:00,withdrawal,500.00,,,ATM withdrawal
+TXN020,ACC1007,David Martinez,2026-02-09 15:30:00,transfer,1200.00,ACC1008,Jennifer Taylor,Personal transfer
+TXN021,ACC1008,Jennifer Taylor,2026-02-05 09:00:00,deposit,5500.00,,,Salary deposit
+TXN022,ACC1008,Jennifer Taylor,2026-02-06 14:30:00,withdrawal,800.00,,,Cash withdrawal
+TXN023,ACC1009,Christopher Lee,2026-02-10 08:00:00,deposit,9800.00,,,Cash deposit
+TXN024,ACC1009,Christopher Lee,2026-02-10 08:30:00,deposit,9850.00,,,Cash deposit
+TXN025,ACC1009,Christopher Lee,2026-02-10 09:00:00,deposit,9900.00,,,Cash deposit
+TXN026,ACC1009,Christopher Lee,2026-02-10 09:30:00,deposit,9750.00,,,Cash deposit
+TXN027,ACC1009,Christopher Lee,2026-02-10 10:00:00,deposit,9820.00,,,Cash deposit
+TXN028,ACC1010,Amanda White,2026-02-11 12:00:00,transfer,22000.00,OFF002,Offshore Trust,Investment
+TXN029,ACC1010,Amanda White,2026-02-11 13:00:00,transfer,21500.00,OFF002,Offshore Trust,Portfolio transfer
+TXN030,ACC1011,James Garcia,2026-02-08 10:30:00,deposit,4200.00,,,Business deposit
+TXN031,ACC1011,James Garcia,2026-02-09 11:45:00,withdrawal,1500.00,,,Operating expenses
+TXN032,ACC1012,Patricia Rodriguez,2026-02-10 15:00:00,deposit,6800.00,,,Commission deposit
+TXN033,ACC1012,Patricia Rodriguez,2026-02-11 09:00:00,transfer,3500.00,ACC1013,Mark Thompson,Expense reimbursement
+TXN034,ACC1013,Mark Thompson,2026-02-06 08:00:00,deposit,7200.00,,,Consulting payment
+TXN035,ACC1013,Mark Thompson,2026-02-07 10:00:00,withdrawal,2000.00,,,Office supplies
+TXN036,ACC1014,Linda Martinez,2026-02-10 11:00:00,deposit,9900.00,,,Cash deposit
+TXN037,ACC1014,Linda Martinez,2026-02-10 12:00:00,deposit,9850.00,,,Cash deposit
+TXN038,ACC1014,Linda Martinez,2026-02-10 13:00:00,deposit,9920.00,,,Cash deposit
+TXN039,ACC1015,Daniel Harris,2026-02-09 09:30:00,transfer,16000.00,CEX002,Quick Cash Exchange,Money exchange
+TXN040,ACC1015,Daniel Harris,2026-02-09 14:00:00,withdrawal,8000.00,,,Large withdrawal

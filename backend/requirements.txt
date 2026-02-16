@@ -1,0 +1,34 @@
+# Python dependencies for SAR Backend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+sqlalchemy==2.0.25
+pymysql==1.1.0
+cryptography==41.0.7
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+reportlab==4.0.9
+python-dotenv==1.0.0
+
+# LLM & AI Dependencies
+langchain==0.1.20
+langchain-community==0.0.38
+openai==1.14.0  # For OpenAI-compatible APIs
+httpx==0.27.0
+
+# Local LLM Support (Optional - for Llama, Mistral)
+# Uncomment if using local models:
+# llama-cpp-python==0.2.56
+# ctransformers==0.2.27
+
+# AWS Bedrock Support (Optional)
+# Uncomment if using Amazon Bedrock:
+# boto3==1.34.69
+# langchain-aws==0.1.0
+
+# Vector Database for RAG
+chromadb==0.4.24
+sentence-transformers==2.5.1
+
+# Explainability
+tiktoken==0.6.0  # Token counting for audit trail
